@@ -31,7 +31,3 @@ Python, Flask, Scikit-learn, Pandas
 
 License
 MIT
-
-text
-
-Choose whichever fits your needs! The first one is more professional and detailed.
